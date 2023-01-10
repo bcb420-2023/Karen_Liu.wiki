@@ -1,4 +1,4 @@
 **Welcome to Karen Liu's wiki!**
 
-Journal Entries
+All my journal entries will be linked here. 
 
