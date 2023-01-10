@@ -1,4 +1,6 @@
 **Welcome to Karen Liu's wiki!**
 
-All my journal entries will be linked here. 
+I'm a fourth-year BCB specialist + statistics major + cs minor. 
+
+To contact me, please email: karenq.liu@mail.utoronto.ca
 
