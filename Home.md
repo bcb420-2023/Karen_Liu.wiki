@@ -1,4 +1,4 @@
-Welcome to Karen Liu's wiki!
+**Welcome to Karen Liu's wiki!**
 
 I'm a fourth-year BCB specialist + statistics major + cs minor. 
 
