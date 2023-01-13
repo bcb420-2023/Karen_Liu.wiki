@@ -6,5 +6,5 @@ To contact me, please email: **karenq.liu@mail.utoronto.ca**
 
 ## Journal Entries
 
-## Setup
+### Setup
 * [Account Setup](https://github.com/bcb420-2023/Karen_Liu/wiki/1.1-Account-Set-up)
