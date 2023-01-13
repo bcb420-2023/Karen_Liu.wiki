@@ -5,4 +5,4 @@ I'm a fourth-year BCB specialist + statistics major + cs minor.
 To contact me, please email: **karenq.liu@mail.utoronto.ca**
 
 1. Set-up
-> 1.1 [Account Setup](https://github.com/bcb420-2023/Karen_Liu/wiki/1.1-Account-Set-up)
+[Account Setup](https://github.com/bcb420-2023/Karen_Liu/wiki/1.1-Account-Set-up)
