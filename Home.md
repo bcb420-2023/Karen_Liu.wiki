@@ -7,4 +7,11 @@ To contact me, please email: **karenq.liu@mail.utoronto.ca**
 ## Journal Entries
 
 ### Setup
-* [Account Setup](https://github.com/bcb420-2023/Karen_Liu/wiki/1.1-Account-Set-up)
+1.  [Account Setup](https://github.com/bcb420-2023/Karen_Liu/wiki/1.1-Account-Set-up)
+
+### Basic Course Preparation
+1. Plagiarism
+2. Data backups
+3. Netiquette 
+4. Technical Questions
+5. Bioinformatics Information Sources
