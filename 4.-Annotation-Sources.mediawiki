@@ -1,1 +1,1 @@
-BIOGRID
+ClinVar
