@@ -25,3 +25,6 @@ Specifics regarding each, including the update cycle, path, and coverage can be 
 
 ### What identifiers are associated with these annotations?
 A ClinVar record is identified using their ClinVar accession and version number, as well as identifiers for the gene/allele that the report is referring to using the HGVS expression, published allele names, and other database identifiers. 
+
+## References
+Landrum MJ, Chitipiralla S, Brown GR, Chen C, Gu B, Hart J, Hoffman D, Jang W, Kaur K, Liu C, Lyoshin V, Maddipatla Z, Maiti R, Mitchell J, O'Leary N, Riley GR, Shi W, Zhou G, Schneider V, Maglott D, Holmes JB, Kattman BL. ClinVar: improvements to accessing data. Nucleic Acids Res. 2020 Jan 8;48(D1):D835-D844. doi: 10.1093/nar/gkz972. PMID: 31777943; PMCID: PMC6943040.
