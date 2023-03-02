@@ -7,7 +7,10 @@ To contact me, please email: **karenq.liu@mail.utoronto.ca**
 ## Journal Entries
 
 ### Set up
-1.  [Account Setup](https://github.com/bcb420-2023/Karen_Liu/wiki/1.1-Account-Set-up)
+001.  [Account Setup](https://github.com/bcb420-2023/Karen_Liu/wiki/1.1-Account-Set-up)
 
 ### Homework
-HW1. 
+HW1. [Annotation Sources](https://github.com/bcb420-2023/Karen_Liu/wiki/HW1.-Annotation-Sources-(ClinVar))
+
+### Assignments
+A01. 
